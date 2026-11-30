@@ -1,0 +1,11 @@
+{
+  "name": "ridekick",
+  "description": "Claude finds cars, negotiates the price with dealerships and books your visit. Offers come in writing, with the out-the-door price.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ridekick",
+    "url": "https://www.ridekick.com"
+  },
+  "homepage": "https://www.ridekick.com",
+  "keywords": ["cars", "car-buying", "dealerships", "offers"]
+}
