@@ -6,8 +6,8 @@ What it can do: find cars near you, put a few side by side, send a request for o
 
 You need a Ridekick account in the United States. You sign in to Ridekick when you first use it.
 
-Privacy: Dealerships get your full name, phone and email when you choose to share them, to pick a time to visit or to accept an offer. Privacy policy: https://www.ridekick.com/privacy
+Privacy: Dealerships get your full name, phone and email when you choose to share them, to pick a time to visit or to accept an offer. Read our privacy policy on the Ridekick website.
 
 ## Connect
 
-The plugin's `.mcp.json` points Claude at `https://www.ridekick.com/api/mcp`. You sign in to Ridekick and approve Claude on a Ridekick screen when you first use it.
+You sign in to Ridekick and approve Claude on a Ridekick screen when you first use it.
